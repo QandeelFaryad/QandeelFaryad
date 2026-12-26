@@ -12,5 +12,5 @@ npm-debug.log*
 .vercel
 
 # env files (re-added after malware cleanup)
+.env*
 !.env.example
-config.bat
